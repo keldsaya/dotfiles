@@ -1,0 +1,15 @@
+{
+  "bspwm": "$HOME/.config/bspwm/bspwmrc",
+  "sxhkd": "$HOME/.config/sxhkd/sxhkdrc",
+  "rofi": "$HOME/.config/rofi/config.rasi",
+  "terminal": "$HOME/.config/alacritty/alacritty.toml",
+  "shell": "$HOME/.config/fish/config.fish",
+  "fastfetch": "$HOME/.config/fastfetch/config.jsonc",
+  "logos/arch.txt": "$HOME/.config/fastfetch/logos/arch.txt",
+  "logos/cute.txt": "$HOME/.config/fastfetch/logos/cute.txt",
+  "polybar": "$HOME/.config/polybar/config.ini",
+  "polybar_launch": "$HOME/.config/polybar/polybar_launch",
+  "wallpapers/1.jpg": "$HOME/wallpapers/1.png",
+  "wallpapers/2.jpg": "$HOME/wallpapers/2.png",
+  "vim": "$HOME/.vimrc"
+}

@@ -1,0 +1,51 @@
+configuration {
+  font: "Terminus 10";
+  show-icons: false;
+  drun-display-format: "{name}";
+}
+
+@theme "/dev/null" 
+
+* {
+  bg: #1a1a1a;    
+  fg: #ffffff;   
+  accent: #444444;
+    
+  background-color: transparent;
+  text-color: @fg;
+}
+
+window {
+  background-color: @bg;
+  border: 1px;
+  border-color: @fg; 
+  width: 250px;       
+  location: center;
+  anchor: center;
+}
+
+mainbox {
+  children: [ listview ];
+  padding: 10px;
+}
+
+listview {
+  lines: 6;
+  spacing: 5px;
+  scrollbar: false;
+}
+
+element {
+  padding: 8px;
+  border-radius: 0px;
+}
+
+element selected {
+  background-color: @accent;
+  text-color: @fg;
+}
+
+element-text {
+  vertical-align: 0.5;
+  horizontal-align: 0.5; 
+}
