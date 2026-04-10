@@ -1,0 +1,158 @@
+[colors]
+bg = #000000
+fg = #eaeaea
+border = #ffffff
+background = #282A2E
+background-alt = #373B41
+foreground = #C5C8C6
+primary = #F0C674
+secondary = #8ABEB7
+alert = #A54242
+disabled = #707880
+
+[conf]
+offset-y = 3
+radius = 10
+border-size = 2
+height = 21
+font = "Terminus:size=12;3"
+
+[bar/center]
+width = 110
+height = ${conf.height} 
+offset-x = 50%:-50
+offset-y = ${conf.offset-y}
+radius = ${conf.radius}
+wm-restack = bspwm
+
+background = ${colors.bg}
+foreground = ${colors.fg}
+
+border-size = ${conf.border-size}
+border-color = ${colors.border}
+
+override-redirect = false 
+
+modules-center = date
+
+padding-left = 10
+padding-right = 10
+
+font-0 = ${conf.font}
+
+[module/date]
+type = internal/date
+interval = 1
+date = %m-%d %H:%M
+label = %date%
+
+[bar/left]
+width = 100
+height = ${conf.height} 
+offset-x = 100%:-103
+offset-y = ${conf.offset-y}
+radius = ${conf.radius}
+wm-restack = bspwm
+
+background = ${colors.bg}
+foreground = ${colors.fg}
+
+border-size = ${conf.border-size}
+border-color = ${colors.border}
+
+override-redirect = false 
+modules-right = tray 
+
+font-0 = ${conf.font}
+
+[module/tray]
+type = internal/tray
+format = <tray>
+tray-spacing = 1
+tray-padding = 2
+tray-size = 80%
+
+[bar/bspwm]
+width = 220
+height = ${conf.height} 
+offset-x = 3 
+offset-y = ${conf.offset-y}
+radius = ${conf.radius}
+wm-restack = bspwm
+
+background = ${colors.bg}
+foreground = ${colors.fg}
+
+border-size = ${conf.border-size}
+border-color = ${colors.border}
+
+override-redirect = false 
+modules-left = bspwm
+
+font-0 = ${conf.font}
+[module/bspwm]
+type = internal/bspwm
+enable-click = true
+label-active = %name%
+label-active-background = ${colors.background-alt}
+label-active-padding = 1
+
+label-occupied = %name%
+label-occupied-padding = 1
+
+label-urgent = %name%
+label-urgent-background = ${colors.alert}
+label-urgent-padding = 1
+
+label-empty = %name%
+label-empty-foreground = ${colors.disabled}
+label-empty-padding = 1
+[bar/window]
+width = 350
+height = ${conf.height} 
+offset-x = 227
+offset-y = ${conf.offset-y}
+radius = ${conf.radius}
+wm-restack = bspwm
+
+background = ${colors.bg}
+foreground = ${colors.fg}
+
+border-size = ${conf.border-size}
+border-color = ${colors.border}
+
+override-redirect = false 
+padding-left = 1
+modules-left = xwindow
+
+font-0 = ${conf.font}
+[module/xwindow]
+type = internal/xwindow
+label = %title:0:41...%
+
+
+[bar/cpu]
+width = 75
+height = ${conf.height} 
+offset-x = 580
+offset-y = ${conf.offset-y}
+radius = ${conf.radius}
+
+background = ${colors.bg}
+foreground = ${colors.fg}
+
+border-size = ${conf.border-size}
+border-color = ${colors.border}
+
+override-redirect = false 
+padding-left = 1
+modules-left = cpu
+
+font-0 = ${conf.font}
+
+[module/cpu]
+type = internal/cpu
+interval = 1
+format-prefix = "CPU "
+label = %percentage:2%%
+

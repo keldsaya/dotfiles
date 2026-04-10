@@ -1,10 +1,11 @@
 call plug#begin('~/.vim/plugged')
 
 Plug 'neoclide/coc.nvim', {'branch': 'release'}
+Plug 'morhetz/gruvbox'
 
 call plug#end()
 
-syntax off
+syntax on
 
 set mouse=
 set number
@@ -16,10 +17,11 @@ set hlsearch
 set ignorecase
 set smartcase
 set incsearch
-"set cursorline
+set cursorline
 
 set termguicolors
 set background=dark
+colorscheme gruvbox
 
 set hidden
 set updatetime=300
