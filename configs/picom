@@ -1,0 +1,7 @@
+vsync = true;
+backend = "glx";
+use-damage = false;
+fading = true;
+fade-out-step = 1.0;
+fade-ir-step = 1.0;
+fade-delta = 10;

@@ -9,6 +9,7 @@
   "logos/cute.txt": "$HOME/.config/fastfetch/logos/cute.txt",
   "polybar": "$HOME/.config/polybar/config.ini",
   "polybar_launch": "$HOME/.config/polybar/polybar_launch",
+  "picom": "$HOME/.config/picom/picom.conf",
   "wallpapers/1.jpg": "$HOME/wallpapers/1.png",
   "wallpapers/2.jpg": "$HOME/wallpapers/2.png",
   "vim": "$HOME/.vimrc"
