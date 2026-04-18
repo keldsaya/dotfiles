@@ -1,0 +1,7 @@
+[user]
+	email = keldsaya@gmail.com
+	name = keldsaya
+[core]
+	pager = more
+[push]
+	autoSetupRemote = true

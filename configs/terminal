@@ -1,7 +1,7 @@
 [font]
 size = 12.0
-normal = { family = "Terminus", style = "Medium" }
-bold = { family = "Terminus", style = "Medium" }
+normal = { family = "PxPlus IBM VGA 8", style = "Regular" }
+bold = { family = "PxPlus IBM VGA 8", style = "Regular" }
 
 [colors]
 [colors.primary]
@@ -19,5 +19,9 @@ cyan = "#55ffff"
 white = "#ffffff"
 
 [window]
-padding = { x = 5, y = 5 }
+padding = { x = 0, y = 0 }
 dimensions = { columns = 80, lines = 25 }
+
+[terminal.shell]
+program = "/bin/zsh"
+args = ["--login"]

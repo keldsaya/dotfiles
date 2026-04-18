@@ -1,0 +1,11 @@
+zstyle ':prompt:grml:left:items' user at host path
+
+zstyle ':prompt:grml:left:setup:user' post '%F{blue}'
+zstyle ':prompt:grml:left:setup:at' pre '%f'
+
+zstyle ':prompt:grml:right:items' ''
+
+zstyle ':vcs_info:*' enable none
+
+autoload -Uz promptinit
+promptinit

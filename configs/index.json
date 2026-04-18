@@ -1,4 +1,6 @@
 {
+  "zshrc": "$HOME/.zshrc",
+  "git": "$HOME/.gitconfig",
   "bspwm": "$HOME/.config/bspwm/bspwmrc",
   "sxhkd": "$HOME/.config/sxhkd/sxhkdrc",
   "rofi": "$HOME/.config/rofi/config.rasi",
