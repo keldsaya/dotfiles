@@ -7,5 +7,7 @@ zstyle ':prompt:grml:right:items' ''
 
 zstyle ':vcs_info:*' enable none
 
+alias ls='ls -1p --group-directories-first --color=always | pr -T -o 4'
+
 autoload -Uz promptinit
 promptinit

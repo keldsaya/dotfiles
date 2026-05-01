@@ -22,6 +22,3 @@ white = "#ffffff"
 padding = { x = 0, y = 0 }
 dimensions = { columns = 80, lines = 25 }
 
-[terminal.shell]
-program = "/bin/zsh"
-args = ["--login"]

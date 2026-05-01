@@ -2,6 +2,9 @@ configuration {
   font: "Terminus 10";
   show-icons: false;
   drun-display-format: "{name}";
+
+  kb-row-up:    "k,Up,Control+p";
+  kb-row-down:  "j,Down,Control+n";
 }
 
 @theme "/dev/null" 

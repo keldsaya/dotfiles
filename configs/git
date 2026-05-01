@@ -5,3 +5,9 @@
 	pager = more
 [push]
 	autoSetupRemote = true
+[safe]
+	directory = /home/keldsaya/disks/develop/Projects/Unity/dots/Library/PackageCache/.tmp-102321-BJtdeDcXp66Q/clone
+	directory = /home/keldsaya/disks/develop/Projects/Unity/Tests/Assets/Shared/Clang
+	directory = /home/keldsaya/disks/develop/Projects/Unity/Tests/Assets/Modules/Weapon
+	directory = /home/keldsaya/disks/develop/Projects/Unity/ic2/Assets/Plugins/uclang
+	directory = /home/keldsaya/disks/develop/Projects/Unity/ic2
